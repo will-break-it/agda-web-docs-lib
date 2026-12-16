@@ -115,3 +115,7 @@ Contributions are welcome. Please feel free to submit issues and pull requests.
 ## License
 
 MIT
+
+## Author
+
+[Willi Wolff](https://williwolff.com)
